@@ -1,6 +1,12 @@
 # 👁️ BlindAssist AI
 ### Empowering 15 Million Visually Impaired Indians with Free, Tamil-Speaking AI
 
+## 🌐 Live Demo
+
+👉 https://blindassist.streamlit.app
+
+Experience BlindAssist AI directly in your browser—no installation required.
+
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -44,13 +50,17 @@
 ```bash
 brew install tesseract tesseract-lang
 ```
+For Windows and Linux, install Tesseract from the official installer or your package manager.
 
 ### 2. Clone and Setup
 ```bash
-git clone https://github.com/yourusername/blindassist.git
-cd blindassist
+git clone https://github.com/keerthi13k/blindassist-final.git
+cd blindassist-final
 python3 -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+source venv/bin/activate      # macOS/Linux
+# Windows:
+venv\Scripts\activate
+
 pip install -r requirements.txt
 ```
 
